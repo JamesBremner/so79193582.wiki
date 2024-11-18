@@ -1,13 +1,13 @@
 Each cell provides a connection between two of its four sides.  Here are the connected sides for each cell type and rotation
 
-![image](https://github.com/user-attachments/assets/4f5318e5-f4ad-4769-82c3-97b2ed48c5c4)
+
 
 
 | cell | rotations | connected sides |
 |---|---|---|
-|L|0|t,r|
-|L|1|r,b|
-|L|2|b,l|
-|L|3|l,t|
-|I|0|l,r|
-|I|1|t,b|
+L|0|t r
+L|1|r b
+L|2|b l
+L|3|l t
+I|0|l r
+I|1|t b
